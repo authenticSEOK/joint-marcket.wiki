@@ -12,7 +12,13 @@
 *  발표 준비
 *  화면목록 <br>
 
-![화면목록](https://user-images.githubusercontent.com/97210509/194064668-1fde42a8-9a7f-4193-a4b5-288d145cdefc.png)
+![화면목록](https://user-images.githubusercontent.com/97210509/194064668-1fde42a8-9a7f-4193-a4b5-288d145cdefc.png) <br>
+![화면목록2](https://user-images.githubusercontent.com/97210509/194064757-60216f7a-ebf7-4f58-9ca4-544fb5dc0ea9.png) <br>
+
+* 메뉴구성 <br>
+
+![메뉴구성](https://user-images.githubusercontent.com/97210509/194064897-143905b4-a257-4b8d-a66a-80f1b7e14cb3.png)
+
 
 ### 장애물
 *  파이어베이스가 검색 및 필터기능을 제대로 지원해주는가
