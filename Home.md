@@ -20,6 +20,10 @@
 
 ![메뉴구성](https://user-images.githubusercontent.com/97210509/194064897-143905b4-a257-4b8d-a66a-80f1b7e14cb3.png)
 
+*사용기술 및 IDE <br>
+
+![KakaoTalk_20221005_215242834_03](https://user-images.githubusercontent.com/97210509/194211486-ed0487ac-a83e-4bf3-9928-7b1b75070116.png)
+
 
 ### 장애물
 *  파이어베이스가 검색 및 필터기능을 제대로 지원해주는가
