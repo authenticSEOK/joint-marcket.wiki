@@ -10,7 +10,7 @@
 
 ## 이번주 회의
 *  **기획 계획서 작성**<br>
- [기획 계획서 초안](https://pointy-need-ff7.notion.site/8904e19815314d6ba83f5ba588b9a274)
+   * [기획 계획서 초안](https://pointy-need-ff7.notion.site/8904e19815314d6ba83f5ba588b9a274)
 *  주요 기능 및 세부 기능 분류<br>
    * 주요 기능 : CRUD, 실시간 채팅, 회원가입 및 로그인, 글 업로드 및 수정<br>
    * 서브 기능 : 필터, 검색
