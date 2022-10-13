@@ -1,6 +1,6 @@
 # 주간 회의록
 ## 작업목록
-*  [작업목록 ](https://pointy-need-ff7.notion.site/f2fbc265c9b74d3cb6034a59dc52d0f7?v=ed32d31f358e49379197166f2bf8fa00)
+ [작업목록 ](https://pointy-need-ff7.notion.site/f2fbc265c9b74d3cb6034a59dc52d0f7?v=ed32d31f358e49379197166f2bf8fa00)
 ## 지난주에 처리한 항목
 *  주제 : 대리구매, 공동구매. 여행메이트 찾기 앱 중 하나
 *  앱 환경에 대한 조사 및 분석
@@ -8,7 +8,7 @@
 
 ## 이번주 회의
 *  기획 계획서 작성<br>
-> [기획 계획서 초안](https://pointy-need-ff7.notion.site/8904e19815314d6ba83f5ba588b9a274)
+ [기획 계획서 초안](https://pointy-need-ff7.notion.site/8904e19815314d6ba83f5ba588b9a274)
 *  주요 기능 및 세부 기능 분류<br>
 >  주요 기능 : CRUD, 실시간 채팅, 회원가입 및 로그인, 검색<br>
 >  서브 기능 : 필터
