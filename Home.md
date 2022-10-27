@@ -43,7 +43,8 @@
 [프로토타입 링크](https://www.figma.com/proto/52WLckpwg3bs5tsbCPZGqi/Untitled?scaling=scale-down&page-id=0%3A1&starting-point-node-id=26%3A2&show-proto-sidebar=1&node-id=26%3A2)
 
 ### 회원가입 FlowChart
-![image](https://user-images.githubusercontent.com/97210509/198353199-c35fa5be-778e-4cf5-a8b3-eb864f9e4345.png)
+![image](https://user-images.githubusercontent.com/97210509/198353585-c886a549-fb2e-4a8b-8018-b0124309e27e.png)
+
 
 ### 장애물
 
