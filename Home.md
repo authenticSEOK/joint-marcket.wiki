@@ -30,7 +30,20 @@
 
 ***
 
+![002](https://user-images.githubusercontent.com/97210509/198350594-bbdd520b-7956-4aaa-89e8-93c6b9f18feb.jpg)
+![003](https://user-images.githubusercontent.com/97210509/198350638-12d87a4e-0d96-4272-839d-d57efb5e65be.jpg)
+![004](https://user-images.githubusercontent.com/97210509/198350676-d0227cde-c505-40f8-a6d2-59db5d6ecba3.jpg)
+![005](https://user-images.githubusercontent.com/97210509/198350723-68a1babf-94cc-4327-8e8b-815a63cc8246.jpg)
+![006](https://user-images.githubusercontent.com/97210509/198350760-0ddb2370-532d-431e-a7d3-bc3073baa6c2.jpg)
+![007](https://user-images.githubusercontent.com/97210509/198350794-29b29cfd-c584-4af2-9018-5f86988cdcd6.jpg)
+![008](https://user-images.githubusercontent.com/97210509/198350831-971b7193-faa0-45e6-9f1c-5f9aa3ea3b65.jpg)
+![009](https://user-images.githubusercontent.com/97210509/198350881-fb0d612f-366c-43ba-99fa-262949403584.jpg)
+![010](https://user-images.githubusercontent.com/97210509/198350923-9e468a00-bd71-4d47-aa1e-8a660f1f1c94.jpg)
+
+[프로토타입 링크](https://www.figma.com/proto/52WLckpwg3bs5tsbCPZGqi/Untitled?scaling=scale-down&page-id=0%3A1&starting-point-node-id=26%3A2&show-proto-sidebar=1&node-id=26%3A2)
 
 ### 장애물
+
+
 1.   파이어베이스가 검색 및 필터기능을 제대로 지원해주는가
 2.   대리구매까지 같이 매칭해줄것인가 그냥 공구매칭만 할 것인가
