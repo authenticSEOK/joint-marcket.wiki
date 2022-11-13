@@ -60,3 +60,6 @@
 ### 3주차 회의록
 
 [3주차 회의록](https://pointy-need-ff7.notion.site/_3-db647675c3e7474f8c4fa3ceea62fea6)
+
+### 4주차 회의록
+[4주차 회의록](https://pointy-need-ff7.notion.site/_4-d26a54aeac9e4ce9a1b460a6c9dbe430)
