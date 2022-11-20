@@ -63,3 +63,6 @@
 
 ### 4주차 회의록
 [4주차 회의록](https://pointy-need-ff7.notion.site/_4-d26a54aeac9e4ce9a1b460a6c9dbe430)
+
+### 5주차 회의록
+[5주차 회의록](https://pointy-need-ff7.notion.site/_5-65194f3bad8f4ee5b411ab3b06e559f3)
