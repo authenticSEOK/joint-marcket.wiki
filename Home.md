@@ -69,3 +69,5 @@
 
 ### 6주차 회의록
 [6주차 회의록](https://pointy-need-ff7.notion.site/_6-a02ad6660a8b451b8ecf581673347c0b)
+
+### 7주차 회의록
