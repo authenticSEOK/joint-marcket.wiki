@@ -75,3 +75,6 @@
 
 ### 8주차 회의록
 [8주차 회의록](https://pointy-need-ff7.notion.site/_8-f2eeded151f446239d47b6d2570933e1)
+
+데모영상링크
+[데모영상링크](https://www.youtube.com/watch?v=N4GRoOaoetA)
