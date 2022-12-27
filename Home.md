@@ -1,6 +1,14 @@
 # 주간 회의록
 ## 작업목록
    * [작업목록 ](https://pointy-need-ff7.notion.site/f2fbc265c9b74d3cb6034a59dc52d0f7?v=ed32d31f358e49379197166f2bf8fa00)
+   *첫주차 발표 ppt 
+[졸프2022-2_계획_GGH.pptx.pptx](https://github.com/authenticSEOK/joint-marcket/files/10305646/2022-2_._GGH.pptx.pptx)
+
+
+* 프로젝트 최종 시안서
+[졸업프로젝트 시안서 (최종).pdf](https://github.com/authenticSEOK/joint-marcket/files/10305644/default.pdf)
+
+
 ## 지난주에 처리한 항목
 *  주제 : 대리구매, 공동구매. 여행메이트 찾기 앱 중 하나
 *  앱 환경에 대한 조사 및 분석
@@ -25,11 +33,12 @@
 ![메뉴구성](https://user-images.githubusercontent.com/97210509/194064897-143905b4-a257-4b8d-a66a-80f1b7e14cb3.png)
 
 *사용기술 및 IDE <br>
-*역할분담
-![KakaoTalk_20221227_121009698](https://user-images.githubusercontent.com/86618330/209605275-fa26047f-32a9-4d19-ae8e-5a8edd77fd66.png)
-
 
 ![KakaoTalk_20221005_215242834_03](https://user-images.githubusercontent.com/97210509/194211486-ed0487ac-a83e-4bf3-9928-7b1b75070116.png)
+
+*역할분담
+![KakaoTalk_20221227_121009698](https://user-images.githubusercontent.com/86618330/209605370-411395fc-1119-43f5-86d5-3e0aa7f8529c.png)
+
 
 ***
 
@@ -73,12 +82,5 @@
 ### 6주차 회의록
 [6주차 회의록](https://pointy-need-ff7.notion.site/_6-a02ad6660a8b451b8ecf581673347c0b)
 
-### 7주차 회의록
-[7주차 회의록](https://pointy-need-ff7.notion.site/_7-3e188e47a4b740f0b016d36231884c7e)
 
-### 8주차 회의록
-[8주차 회의록](https://pointy-need-ff7.notion.site/_8-f2eeded151f446239d47b6d2570933e1)
 
-데모영상링크
-
-[데모영상링크](https://www.youtube.com/watch?v=N4GRoOaoetA)
