@@ -25,6 +25,9 @@
 ![메뉴구성](https://user-images.githubusercontent.com/97210509/194064897-143905b4-a257-4b8d-a66a-80f1b7e14cb3.png)
 
 *사용기술 및 IDE <br>
+*역할분담
+![KakaoTalk_20221227_121009698](https://user-images.githubusercontent.com/86618330/209605275-fa26047f-32a9-4d19-ae8e-5a8edd77fd66.png)
+
 
 ![KakaoTalk_20221005_215242834_03](https://user-images.githubusercontent.com/97210509/194211486-ed0487ac-a83e-4bf3-9928-7b1b75070116.png)
 
