@@ -1,4 +1,4 @@
-# 주간 회의록
+# 주간 회의록 
 ## 작업목록
    * [작업목록 ](https://pointy-need-ff7.notion.site/f2fbc265c9b74d3cb6034a59dc52d0f7?v=ed32d31f358e49379197166f2bf8fa00)
    *첫주차 발표 ppt 
@@ -67,20 +67,27 @@
 
 
 ***
-
+여기서부터는 노션에 따로 정리한 회의록입니다. 
+링크를 따라 들어가시면 됩니다
 
 ### 3주차 회의록
 
-[3주차 회의록](https://pointy-need-ff7.notion.site/_3-db647675c3e7474f8c4fa3ceea62fea6)
+[3주차 회의록 링크](https://pointy-need-ff7.notion.site/_3-db647675c3e7474f8c4fa3ceea62fea6)
 
 ### 4주차 회의록
-[4주차 회의록](https://pointy-need-ff7.notion.site/_4-d26a54aeac9e4ce9a1b460a6c9dbe430)
+[4주차 회의록 링크](https://pointy-need-ff7.notion.site/_4-d26a54aeac9e4ce9a1b460a6c9dbe430)
 
 ### 5주차 회의록
-[5주차 회의록](https://pointy-need-ff7.notion.site/_5-65194f3bad8f4ee5b411ab3b06e559f3)
+[5주차 회의록 링크](https://pointy-need-ff7.notion.site/_5-65194f3bad8f4ee5b411ab3b06e559f3)
 
 ### 6주차 회의록
-[6주차 회의록](https://pointy-need-ff7.notion.site/_6-a02ad6660a8b451b8ecf581673347c0b)
+[6주차 회의록 링크](https://pointy-need-ff7.notion.site/_6-a02ad6660a8b451b8ecf581673347c0b)
 
+### 7주차 회의록
+[7주차 회의록 링크](https://pointy-need-ff7.notion.site/_7-3e188e47a4b740f0b016d36231884c7e)
 
+### 8주차 회의록
+[8주차 회의록 링크](https://pointy-need-ff7.notion.site/_8-f2eeded151f446239d47b6d2570933e1)
 
+### 도메인 링크
+[도메인](https://purchase-8396b.web.app/)
